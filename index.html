@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="StreamFlix - Votre plateforme de streaming pour films et séries">
+    <title>StreamFlix - Films et Séries en Streaming</title>
+</head>
+
+<body>
+    <header role="banner">
+        <nav class="navbar" role="navigation" aria-label="Navigation principale">
+            <div class="navbar-brand">
+                <a href="#" class="logo" aria-label="Retour à l'accueil StreamFlix">
+                    <img src="images/logo.png" alt="StreamFlix Logo" width="150" height="50">
+                </a>
+            </div>
+
+            <ul class="navbar-menu" role="menubar">
+                <li role="none">
+                    <a href="#" role="menuitem" aria-current="page">Accueil</a>
+                </li>
+                <li role="none">
+                    <a href="#" role="menuitem">Films</a>
+                </li>
+                <li role="none">
+                    <a href="#" role="menuitem">Séries</a>
+                </li>
+                <li role="none">
+                    <a href="#" role="menuitem">Ma Liste</a>
+                </li>
+            </ul>
+
+            <div class="navbar-user">
+                <form class="search-form" role="search" aria-label="Recherche de films et séries">
+                    <label for="search-input" class="sr-only">Rechercher un film ou une série</label>
+                    <input type="search" id="search-input" name="search" placeholder="Rechercher..." aria-describedby="search-help">
+                    <button type="submit" aria-label="Lancer la recherche">
+                        <span class="search-icon" aria-hidden="true">🔍</span>
+                    </button>
+                    <div id="search-help" class="sr-only">Tapez le nom d'un film ou d'une série</div>
+                </form>
+
+                <div class="user-menu">
+                    <button class="user-profile" aria-haspopup="true" aria-expanded="false" aria-label="Menu utilisateur">
+                        <img src="images/user-avatar.png" alt="Avatar utilisateur" width="32" height="32">
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main role="main">
+        <!-- film vedette -->
+        <section class="hero" role="banner" aria-labelledby="hero-title">
+            <div class="hero-background" style="background-image: url('images/hero-bg.jpg')" aria-hidden="true"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 id="hero-title">Inception</h1>
+                <div class="hero-metadata">
+                    <span class="year">2010</span>
+                    <span class="duration">2h28</span>
+                    <div class="rating" aria-label="Note de 4,5 sur 5 étoiles">
+                        <span class="stars" aria-hidden="true">★★★★☆</span>
+                        <span class="score">4.5/5</span>
+                    </div>
+                    <div class="genres">
+                        <span class="genre">Sci-Fi</span>
+                        <span class="genre">Thriller</span>
+                    </div>
+                </div>
+                <p class="hero-description">
+                    Un voleur qui s'infiltre dans les rêves des autres pour voler leurs secrets découvre qu'il doit réaliser l'impossible : planter une idée plutôt que de la voler.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn-primary" aria-label="Lire le film Inception">
+                        <span aria-hidden="true">▶</span> Lecture
+                    </button>
+                    <button class="btn-secondary" aria-label="Plus d'informations sur Inception">
+                        <span aria-hidden="true">ℹ</span> Plus d'infos
+                    </button>
+                    <button class="btn-add-list" aria-label="Ajouter Inception à ma liste">
+                        <span aria-hidden="true">+</span> Ma Liste
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- grilles de films -->
+        <section class="content-sections">
+            <!-- tendances actuelles -->
+            <section class="movie-section" aria-labelledby="trending-title">
+                <h2 id="trending-title">Tendances actuelles</h2>
+                <div class="movie-grid" role="list" aria-label="Films en tendance">
+                    <article class="movie-card" role="listitem">
+                        <div class="movie-poster">
+                            <img src="images/films/darknight.webp" alt="Affiche du film The Dark Knight" loading="lazy">
+                        </div>
+                        <div class="movie-info">
+                            <h3>The Dark Knight</h3>
+                            <div class="movie-metadata">
+                                <span class="year">2008</span>
+                                <span class="duration">2h32</span>
+                                <div class="rating" aria-label="Note de 4,8 sur 5 étoiles">
+                                    <span class="score">4.8/5</span>
+                                </div>
+                            </div>
+                            <div class="genres">
+                                <span class="genre">Action</span>
+                                <span class="genre">Crime</span>
+                                <span class="genre">Drama</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="movie-card" role="listitem">
+                        <div class="movie-poster">
+                            <img src="images/films/Interstellar_film_poster.jpg" alt="Affiche du film Interstellar" loading="lazy">
+                        </div>
+                        <div class="movie-info">
+                            <h3>Interstellar</h3>
+                            <div class="movie-metadata">
+                                <span class="year">2014</span>
+                                <span class="duration">2h49</span>
+                                <div class="rating" aria-label="Note de 4,7 sur 5 étoiles">
+                                    <span class="score">4.7/5</span>
+                                </div>
+                            </div>
+                            <div class="genres">
+                                <span class="genre">Sci-Fi</span>
+                                <span class="genre">Drama</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="movie-card" role="listitem">
+                        <div class="movie-poster">
+                            <img src="images/films/pulp_fiction.jpg" alt="Affiche du film Pulp Fiction" loading="lazy">
+                        </div>
+                        <div class="movie-info">
+                            <h3>Pulp Fiction</h3>
+                            <div class="movie-metadata">
+                                <span class="year">1994</span>
+                                <span class="duration">2h34</span>
+                                <div class="rating" aria-label="Note de 4,6 sur 5 étoiles">
+                                    <span class="score">4.6/5</span>
+                                </div>
+                            </div>
+                            <div class="genres">
+                                <span class="genre">Crime</span>
+                                <span class="genre">Drama</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- reco -->
+            <section class="movie-section" aria-labelledby="recommended-title">
+                <h2 id="recommended-title">Recommandés pour vous</h2>
+                <div class="movie-grid" role="list" aria-label="Films recommandés">
+                    <article class="movie-card" role="listitem">
+                        <div class="movie-poster">
+                            <img src="images/films/inception.webp" alt="Affiche du film Inception" loading="lazy">
+                        </div>
+                        <div class="movie-info">
+                            <h3>Inception</h3>
+                            <div class="movie-metadata">
+                                <span class="year">2010</span>
+                                <span class="duration">2h28</span>
+                                <div class="rating" aria-label="Note de 4,5 sur 5 étoiles">
+                                    <span class="score">4.5/5</span>
+                                </div>
+                            </div>
+                            <div class="genres">
+                                <span class="genre">Sci-Fi</span>
+                                <span class="genre">Thriller</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="movie-card" role="listitem">
+                        <div class="movie-poster">
+                            <img src="images/films/matrix.jpeg" alt="Affiche du film The Matrix" loading="lazy">
+                        </div>
+                        <div class="movie-info">
+                            <h3>The Matrix</h3>
+                            <div class="movie-metadata">
+                                <span class="year">1999</span>
+                                <span class="duration">2h16</span>
+                                <div class="rating" aria-label="Note de 4,5 sur 5 étoiles">
+                                    <span class="score">4.5/5</span>
+                                </div>
+                            </div>
+                            <div class="genres">
+                                <span class="genre">Action</span>
+                                <span class="genre">Sci-Fi</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="movie-card" role="listitem">
+                        <div class="movie-poster">
+                            <img src="images/films/forrest_gump.jpg" alt="Affiche du film Forrest Gump" loading="lazy">
+                        </div>
+                        <div class="movie-info">
+                            <h3>Forrest Gump</h3>
+                            <div class="movie-metadata">
+                                <span class="year">1994</span>
+                                <span class="duration">2h22</span>
+                                <div class="rating" aria-label="Note de 4,4 sur 5 étoiles">
+                                    <span class="score">4.4/5</span>
+                                </div>
+                            </div>
+                            <div class="genres">
+                                <span class="genre">Drama</span>
+                                <span class="genre">Romance</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- nouveautés -->
+            <section class="movie-section" aria-labelledby="new-releases-title">
+                <h2 id="new-releases-title">Nouveautés</h2>
+                <div class="movie-grid" role="list" aria-label="Nouveaux films">
+                    <article class="movie-card" role="listitem">
+                        <div class="movie-poster">
+                            <img src="images/films/Interstellar_film_poster.jpg" alt="Affiche du film Interstellar" loading="lazy">
+                        </div>
+                        <div class="movie-info">
+                            <h3>Interstellar</h3>
+                            <div class="movie-metadata">
+                                <span class="year">2014</span>
+                                <span class="duration">2h49</span>
+                                <div class="rating" aria-label="Note de 4,7 sur 5 étoiles">
+                                    <span class="score">4.7/5</span>
+                                </div>
+                            </div>
+                            <div class="genres">
+                                <span class="genre">Sci-Fi</span>
+                                <span class="genre">Drama</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="movie-card" role="listitem">
+                        <div class="movie-poster">
+                            <img src="images/films/darknight.webp" alt="Affiche du film The Dark Knight" loading="lazy">
+                        </div>
+                        <div class="movie-info">
+                            <h3>The Dark Knight</h3>
+                            <div class="movie-metadata">
+                                <span class="year">2008</span>
+                                <span class="duration">2h32</span>
+                                <div class="rating" aria-label="Note de 4,8 sur 5 étoiles">
+                                    <span class="score">4.8/5</span>
+                                </div>
+                            </div>
+                            <div class="genres">
+                                <span class="genre">Action</span>
+                                <span class="genre">Crime</span>
+                                <span class="genre">Drama</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="movie-card" role="listitem">
+                        <div class="movie-poster">
+                            <img src="images/films/inception.webp" alt="Affiche du film Inception" loading="lazy">
+                        </div>
+                        <div class="movie-info">
+                            <h3>Inception</h3>
+                            <div class="movie-metadata">
+                                <span class="year">2010</span>
+                                <span class="duration">2h28</span>
+                                <div class="rating" aria-label="Note de 4,5 sur 5 étoiles">
+                                    <span class="score">4.5/5</span>
+                                </div>
+                            </div>
+                            <div class="genres">
+                                <span class="genre">Sci-Fi</span>
+                                <span class="genre">Thriller</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <!-- footer -->
+    <footer role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-links">
+                <div class="footer-section">
+                    <h3>Aide</h3>
+                    <ul>
+                        <li><a href="#">Centre d'aide</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Légal</h3>
+                    <ul>
+                        <li><a href="#">Mentions légales</a></li>
+                        <li><a href="#">Conditions d'utilisation</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Suivez-nous</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Suivez-nous sur Facebook">Facebook</a>
+                        <a href="#" aria-label="Suivez-nous sur Twitter">Twitter</a>
+                        <a href="#" aria-label="Suivez-nous sur Instagram">Instagram</a>
+                        <a href="#" aria-label="Suivez-nous sur YouTube">YouTube</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 StreamFlix. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
