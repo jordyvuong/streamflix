@@ -1,0 +1,28 @@
+@use '../utils/variables' as *;
+
+.content-sections {
+  padding: $spacing-xxl $spacing-lg;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.movie-section {
+  margin-bottom: $spacing-xxl;
+
+  h2 {
+    margin-bottom: $spacing-lg;
+    font-weight: 700;
+    color: $text-light;
+  }
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: $spacing-lg;
+
+  @media (max-width: $breakpoint-sm) {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: $spacing-md;
+  }
+}

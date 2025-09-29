@@ -1,0 +1,75 @@
+@use 'sass:color';
+@use '../utils/variables' as *;
+
+footer {
+  background-color: color.adjust($primary-dark, $lightness: -5%);
+  padding: $spacing-xxl 0 $spacing-lg;
+  margin-top: $spacing-xxl;
+
+  .footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 $spacing-lg;
+  }
+
+  .footer-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: $spacing-xl;
+    margin-bottom: $spacing-xl;
+  }
+
+  .footer-section {
+    h3 {
+      color: $text-light;
+      font-size: 1.1rem;
+      margin-bottom: $spacing-md;
+      font-weight: 600;
+    }
+
+    ul {
+      list-style: none;
+
+      li {
+        margin-bottom: $spacing-sm;
+
+        a {
+          color: $text-muted;
+          text-decoration: none;
+          transition: color 0.3s ease;
+
+          &:hover {
+            color: $text-light;
+          }
+        }
+      }
+    }
+  }
+
+  .social-links {
+    display: flex;
+    gap: $spacing-md;
+
+    a {
+      color: $text-muted;
+      text-decoration: none;
+      transition: color 0.3s ease;
+
+      &:hover {
+        color: $primary-red;
+      }
+    }
+  }
+
+  .footer-bottom {
+    text-align: center;
+    padding-top: $spacing-lg;
+    border-top: 1px solid rgba($text-light, 0.1);
+
+    p {
+      color: $text-muted;
+      font-size: $font-size-small;
+      margin: 0;
+    }
+  }
+}

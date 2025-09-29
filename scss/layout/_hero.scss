@@ -1,0 +1,118 @@
+@use '../utils/variables' as *;
+@use '../utils/mixins' as *;
+
+.hero {
+  position: relative !important;
+  height: 70vh !important;
+  min-height: 500px !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  margin-top: 0 !important;
+
+  // Overlay effect
+  &::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .hero-background {
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    z-index: 0 !important;
+  }
+
+  .hero-content {
+    position: relative !important;
+    z-index: 3 !important;
+    max-width: 600px !important;
+    padding: 0 $spacing-lg !important;
+    text-align: left !important;
+    width: 100% !important;
+
+    h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: $spacing-md;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+
+      @media (max-width: $breakpoint-md) {
+        font-size: 2rem;
+      }
+    }
+
+    .hero-metadata {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: $spacing-md;
+      margin-bottom: $spacing-lg;
+      font-size: $font-size-small;
+
+      .year, .duration {
+        color: $text-muted;
+        font-weight: 500;
+      }
+
+      .rating {
+        display: flex;
+        align-items: center;
+        gap: $spacing-xs;
+
+        .score {
+          color: $text-light;
+          font-weight: 600;
+        }
+      }
+
+      .genres {
+        display: flex;
+        gap: $spacing-xs;
+
+        .genre {
+          background-color: rgba($secondary-gray, 0.4);
+          padding: $spacing-xs $spacing-sm;
+          border-radius: $border-radius-sm;
+          font-size: 0.75rem;
+          font-weight: 500;
+        }
+      }
+    }
+
+    .hero-description {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: $spacing-xl;
+      color: rgba($text-light, 0.9);
+      text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: $spacing-md;
+
+      @media (max-width: $breakpoint-sm) {
+        flex-direction: column;
+
+        button {
+          width: 100%;
+          justify-content: center;
+        }
+      }
+    }
+  }
+}

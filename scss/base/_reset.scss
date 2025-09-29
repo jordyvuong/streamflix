@@ -1,0 +1,49 @@
+// ========================================
+// STREAMFLIX RESET
+// ========================================
+
+@use '../utils/variables' as *;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  line-height: 1.6;
+  font-family: $font-primary !important;
+  background-color: $primary-dark !important;
+  color: $text-light !important;
+  overflow-x: hidden;
+  padding-top: 80px !important; // Space for fixed navbar
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+input, textarea, select {
+  font-family: inherit;
+}

@@ -1,0 +1,69 @@
+@use '../utils/variables' as *;
+@use '../utils/mixins' as *;
+
+.movie-card {
+  background: transparent;
+  border-radius: $border-radius-md;
+  overflow: hidden;
+  @include card-hover-effect;
+
+  .movie-poster {
+    position: relative;
+
+    img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 2/3;
+      object-fit: cover;
+    }
+  }
+
+  .movie-info {
+    padding: $spacing-sm;
+
+    h3 {
+      font-size: 1.1rem;
+      margin-bottom: $spacing-xs;
+      font-weight: 600;
+    }
+
+    .movie-metadata {
+      display: flex;
+      align-items: center;
+      gap: $spacing-sm;
+      margin-bottom: $spacing-xs;
+      font-size: $font-size-small;
+      color: $text-muted;
+
+      .year, .duration {
+        color: $text-muted;
+      }
+
+      .rating {
+        display: flex;
+        align-items: center;
+        gap: $spacing-xs;
+
+        .score {
+          color: $text-light;
+          font-weight: 600;
+        }
+      }
+    }
+
+    .genres {
+      display: flex;
+      flex-wrap: wrap;
+      gap: $spacing-xs;
+
+      .genre {
+        background-color: rgba($secondary-gray, 0.3);
+        color: $text-light;
+        padding: $spacing-xs $spacing-sm;
+        border-radius: $border-radius-sm;
+        font-size: 0.75rem;
+        font-weight: 500;
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "streamflix",
+  "version": "1.0.0",
+  "description": "StreamFlix - Plateforme de streaming pour films et séries",
+  "main": "index.html",
+  "scripts": {
+    "sass": "sass scss/style.scss css/style.css",
+    "sass:watch": "sass --watch scss/style.scss css/style.css",
+    "sass:build": "sass scss/style.scss css/style.css --style=compressed"
+  },
+  "devDependencies": {
+    "sass": "^1.69.0"
+  },
+  "keywords": ["streaming", "films", "series", "netflix-clone"],
+  "author": "StreamFlix Team",
+  "license": "MIT"
+}

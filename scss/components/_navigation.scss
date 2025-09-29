@@ -1,0 +1,85 @@
+@use '../utils/variables' as *;
+
+.navbar-custom {
+  background-color: $primary-dark;
+  padding: $spacing-md 0;
+  border-bottom: 1px solid rgba($text-light, 0.1);
+
+  .navbar-brand .logo img {
+    height: 40px;
+    width: auto;
+  }
+
+  .navbar-nav .nav-link {
+    color: $text-light;
+    font-weight: 500;
+    margin: 0 $spacing-sm;
+    transition: color 0.3s ease;
+
+    &:hover,
+    &:focus {
+      color: $primary-red;
+    }
+
+    &[aria-current="page"] {
+      color: $primary-red;
+      font-weight: 600;
+    }
+  }
+
+  .search-form {
+    position: relative;
+
+    input {
+      background-color: rgba($text-light, 0.1);
+      border: 1px solid rgba($text-light, 0.3);
+      color: $text-light;
+      padding: $spacing-sm $spacing-lg $spacing-sm $spacing-md;
+      border-radius: $border-radius-sm;
+      width: 250px;
+
+      &::placeholder {
+        color: $text-muted;
+      }
+
+      &:focus {
+        outline: none;
+        border-color: $primary-red;
+        background-color: rgba($text-light, 0.15);
+      }
+    }
+
+    button {
+      position: absolute;
+      right: $spacing-sm;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      color: $text-muted;
+      cursor: pointer;
+
+      &:hover {
+        color: $text-light;
+      }
+    }
+  }
+
+  .user-profile {
+    background: none;
+    border: none;
+    padding: 0;
+
+    img {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 2px solid transparent;
+      transition: border-color 0.3s ease;
+
+      &:hover {
+        border-color: $primary-red;
+      }
+    }
+  }
+}
