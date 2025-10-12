@@ -335,74 +335,149 @@ footer .footer-bottom p {
   margin: 0;
 }
 
-.navbar-custom {
-  background-color: #221f1f;
-  padding: 1rem 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+.netflix-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  height: 70px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.7) 10%, transparent 100%);
+  transition: background-color 0.4s ease;
 }
-.navbar-custom .navbar-brand .logo img {
-  height: 40px;
-  width: auto;
+.netflix-navbar.scrolled {
+  background-color: #141414 !important;
 }
-.navbar-custom .navbar-nav .nav-link {
-  color: #ffffff;
-  font-weight: 500;
-  margin: 0 0.5rem;
+.netflix-navbar .brand-logo {
+  text-decoration: none;
+}
+.netflix-navbar .brand-logo .brand-text {
+  font-size: 28px;
+  font-weight: 900;
+  color: white;
+  font-family: "Arial Black", Arial, sans-serif;
+  letter-spacing: -1px;
+}
+.netflix-navbar .brand-logo .brand-text .brand-accent {
+  color: #e50914;
+}
+.netflix-navbar .brand-logo:hover .brand-text .brand-accent {
+  color: rgb(246.6428571429, 42.3571428571, 52.5714285714);
+}
+.netflix-navbar .nav-links .nav-link {
+  color: #e5e5e5;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 400;
   transition: color 0.3s ease;
-}
-.navbar-custom .navbar-nav .nav-link:hover, .navbar-custom .navbar-nav .nav-link:focus {
-  color: #e50914;
-}
-.navbar-custom .navbar-nav .nav-link[aria-current=page] {
-  color: #e50914;
-  font-weight: 600;
-}
-.navbar-custom .search-form {
   position: relative;
 }
-.navbar-custom .search-form input {
-  background-color: rgba(255, 255, 255, 0.1);
+.netflix-navbar .nav-links .nav-link:hover {
+  color: #b3b3b3;
+}
+.netflix-navbar .nav-links .nav-link.active {
+  color: white;
+  font-weight: 500;
+}
+.netflix-navbar .search-form {
+  margin: 0;
+}
+.netflix-navbar .search-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.4);
   border: 1px solid rgba(255, 255, 255, 0.3);
-  color: #ffffff;
-  padding: 0.5rem 1.5rem 0.5rem 1rem;
   border-radius: 4px;
-  width: 250px;
+  padding: 8px 12px;
+  transition: all 0.3s ease;
+  width: 200px;
 }
-.navbar-custom .search-form input::placeholder {
-  color: #999999;
+.netflix-navbar .search-wrapper:hover {
+  border-color: rgba(255, 255, 255, 0.5);
+  background: rgba(0, 0, 0, 0.6);
 }
-.navbar-custom .search-form input:focus {
+.netflix-navbar .search-wrapper:focus-within {
+  border-color: white;
+  background: rgba(0, 0, 0, 0.8);
+}
+.netflix-navbar .search-icon {
+  color: #b3b3b3;
+  margin-right: 8px;
+  flex-shrink: 0;
+  font-size: 14px;
+}
+.netflix-navbar .search-input {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 14px;
   outline: none;
-  border-color: #e50914;
-  background-color: rgba(255, 255, 255, 0.15);
+  width: 100%;
 }
-.navbar-custom .search-form button {
-  position: absolute;
-  right: 0.5rem;
-  top: 50%;
-  transform: translateY(-50%);
+.netflix-navbar .search-input::placeholder {
+  color: #b3b3b3;
+}
+.netflix-navbar .profile-btn {
   background: none;
   border: none;
-  color: #999999;
+  display: flex;
+  align-items: center;
+  gap: 8px;
   cursor: pointer;
+  padding: 4px;
 }
-.navbar-custom .search-form button:hover {
-  color: #ffffff;
-}
-.navbar-custom .user-profile {
-  background: none;
-  border: none;
-  padding: 0;
-}
-.navbar-custom .user-profile img {
+.netflix-navbar .profile-avatar {
   width: 32px;
   height: 32px;
-  border-radius: 50%;
-  border: 2px solid transparent;
-  transition: border-color 0.3s ease;
+  border-radius: 4px;
+  object-fit: cover;
 }
-.navbar-custom .user-profile img:hover {
-  border-color: #e50914;
+.netflix-navbar .dropdown-arrow {
+  color: white;
+  transition: transform 0.3s ease;
+}
+.netflix-navbar .profile-btn[aria-expanded=true] .dropdown-arrow {
+  transform: rotate(180deg);
+}
+.netflix-navbar .profile-menu {
+  background-color: rgba(0, 0, 0, 0.9);
+  border: 1px solid #333;
+  border-radius: 4px;
+  min-width: 180px;
+  margin-top: 8px;
+}
+.netflix-navbar .profile-menu .dropdown-item {
+  color: white;
+  padding: 8px 16px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.netflix-navbar .profile-menu .dropdown-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+.netflix-navbar .profile-mini {
+  width: 24px;
+  height: 24px;
+  border-radius: 2px;
+}
+.netflix-navbar .mobile-menu-btn {
+  background: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  cursor: pointer;
+  padding: 8px;
+}
+.netflix-navbar .mobile-menu-btn span {
+  width: 20px;
+  height: 2px;
+  background-color: white;
+  transition: all 0.3s ease;
 }
 
 .btn-primary {

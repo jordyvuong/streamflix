@@ -11,7 +11,15 @@
   "devDependencies": {
     "sass": "^1.69.0"
   },
-  "keywords": ["streaming", "films", "series", "netflix-clone"],
+  "keywords": [
+    "streaming",
+    "films",
+    "series",
+    "netflix-clone"
+  ],
   "author": "StreamFlix Team",
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.12.2"
+  }
 }
