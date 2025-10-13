@@ -1,3 +1,4 @@
+@charset "UTF-8";
 :root {
   --bs-primary: #e50914;
   --bs-secondary: #564d4d;
@@ -369,7 +370,7 @@ footer .footer-bottom p {
   text-decoration: none;
   font-size: 14px;
   font-weight: 400;
-  transition: color 0.3s ease;
+  transition: all 0.3s ease;
   position: relative;
 }
 .netflix-navbar .nav-links .nav-link:hover {
@@ -378,6 +379,20 @@ footer .footer-bottom p {
 .netflix-navbar .nav-links .nav-link.active {
   color: white;
   font-weight: 500;
+}
+.netflix-navbar .nav-links .nav-link.quiz-link {
+  background: rgba(229, 9, 20, 0.2);
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  border: 1px solid rgba(229, 9, 20, 0.5);
+  color: white;
+  font-weight: 600;
+}
+.netflix-navbar .nav-links .nav-link.quiz-link:hover {
+  background: rgba(229, 9, 20, 0.4);
+  border-color: #e50914;
+  color: white;
+  transform: translateY(-2px);
 }
 .netflix-navbar .search-form {
   margin: 0;
@@ -616,6 +631,183 @@ footer .footer-bottom p {
   border-radius: 4px;
   font-size: 0.75rem;
   font-weight: 500;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.toggle-section-btn {
+  transition: all 0.3s ease;
+}
+.toggle-section-btn:hover {
+  background-color: rgba(255, 255, 255, 0.2) !important;
+  transform: translateY(-2px);
+}
+
+.watched {
+  opacity: 0.6;
+  position: relative;
+  transition: opacity 0.3s ease;
+}
+.watched::after {
+  content: "✓ Vu";
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #28a745;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: bold;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  z-index: 10;
+}
+.watched:hover {
+  opacity: 0.8;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(5px);
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.modal-content {
+  background-color: #221f1f;
+  color: #ffffff;
+  margin: 10% auto;
+  padding: 30px;
+  border: 1px solid rgba(229, 9, 20, 0.3);
+  width: 90%;
+  max-width: 600px;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(229, 9, 20, 0.3);
+  position: relative;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+.close {
+  color: #999999;
+  float: right;
+  font-size: 32px;
+  font-weight: bold;
+  line-height: 1;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+.close:hover, .close:focus {
+  color: #e50914;
+  text-decoration: none;
+}
+
+#modal-body {
+  margin-top: 20px;
+}
+#modal-body h2 {
+  color: #e50914;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+#modal-body p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+#modal-body p strong {
+  color: #ffffff;
+}
+
+body {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dark-theme {
+  background-color: #0a0a0a !important;
+  color: #f0f0f0 !important;
+}
+.dark-theme .hero-overlay {
+  background: linear-gradient(to top, #0a0a0a 0%, rgba(10, 10, 10, 0.8) 50%, rgba(10, 10, 10, 0.3) 100%) !important;
+}
+.dark-theme .card {
+  background-color: #1a1a1a !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+.dark-theme .modal-content {
+  background-color: #1a1a1a !important;
+  border-color: rgba(229, 9, 20, 0.5) !important;
+}
+.dark-theme .netflix-navbar.scrolled {
+  background-color: #0a0a0a !important;
+}
+
+.theme-toggle {
+  position: relative;
+  overflow: hidden;
+}
+.theme-toggle::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+.theme-toggle:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+.alert-warning {
+  background-color: rgba(255, 193, 7, 0.2) !important;
+  border: 1px solid rgba(255, 193, 7, 0.5) !important;
+  color: #ffc107 !important;
+}
+
+.movie-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.movie-card:hover:not(.watched) {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(229, 9, 20, 0.4);
+}
+
+.btn-primary {
+  transition: all 0.3s ease;
+}
+.btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(229, 9, 20, 0.5);
 }
 
 .content-sections {
